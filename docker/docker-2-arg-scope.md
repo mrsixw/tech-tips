@@ -14,5 +14,5 @@ The second `ARG` brings the value into the stage. From that line, it’s availab
 
 ## Sources
 
-- [Docker: Build variables — scope](https://docs.docker.com/build/building/variables/#scope) — checked 15 Dec 2026.
+- [Docker: Build variables — scoping](https://docs.docker.com/build/building/variables/#scoping) — checked 15 Dec 2026.
 - [Docker Official Image tags for `alpine`](https://hub.docker.com/_/alpine) — public `3.25` image tag; checked 15 Dec 2026.

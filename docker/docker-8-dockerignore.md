@@ -4,14 +4,13 @@ Docker sends a build context to the builder. Keep bulky or sensitive leftovers o
 
 ```text
 .git
-node_modules
 **/node_modules
 coverage
-.env
 **/.env
+**/.env.*
 ```
 
-Patterns are matched from the context root. This can speed up builds and stops excluded files from being available to `COPY` or `ADD`. It’s a tidy packing list, not a secret manager—don’t put credentials in the context in the first place.
+Patterns are matched from the context root; `**` also matches nested paths. This can speed up builds and stops excluded files from being available to `COPY` or `ADD`. It’s a tidy packing list, not a secret manager—don’t put credentials in the context in the first place.
 
 ## Sources
 

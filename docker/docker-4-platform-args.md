@@ -16,7 +16,7 @@ COPY --from=build /out/app /app
 ENTRYPOINT ["/app"]
 ```
 
-`BUILDPLATFORM` chooses the builder’s platform; `TARGETOS` and `TARGETARCH` describe the image target. Predefined arguments are global, so declare the target arguments inside a stage before using them there.
+`BUILDPLATFORM` describes the builder’s platform; `FROM --platform=$BUILDPLATFORM` pins the build stage to it. `TARGETOS` and `TARGETARCH` describe the image target. Predefined arguments are global, so declare the target arguments inside a stage before using them there.
 
 Choose the target when building, for example: `docker build --platform linux/arm64 .`.
 
