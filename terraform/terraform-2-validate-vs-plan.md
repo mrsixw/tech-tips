@@ -16,4 +16,4 @@ terraform init
 terraform plan
 ```
 
-**Sources:** [Terraform validate](https://developer.hashicorp.com/terraform/cli/commands/validate), [Terraform plan](https://developer.hashicorp.com/terraform/cli/commands/plan), [Terraform install and release information](https://developer.hashicorp.com/terraform/install). Availability checked 15 December 2026; Terraform 1.17.1.
+**Sources:** [Terraform validate](https://developer.hashicorp.com/terraform/cli/commands/validate), [Terraform plan](https://developer.hashicorp.com/terraform/cli/commands/plan), [Terraform 1.17.1 release](https://github.com/hashicorp/terraform/releases/tag/v1.17.1). Availability checked 15 December 2026; Terraform 1.17.1.
