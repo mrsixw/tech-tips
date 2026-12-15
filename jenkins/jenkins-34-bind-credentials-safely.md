@@ -6,12 +6,12 @@ Keep secrets in Jenkins Credentials, then scope their use to a small block with 
 withCredentials([string(credentialsId: 'demo-token', variable: 'TOKEN')]) {
     sh '''
         set +x
-        tool
+        ./publish.sh
     '''
 }
 ```
 
-Here, `tool` reads `TOKEN` from its environment. The single-quoted Groovy string avoids interpolating the secret into the Pipeline command, and `set +x` disables shell tracing. Don’t put secrets in command-line arguments, print them, or run untrusted code while they’re in scope. Other processes running as the same account on an agent may be able to read environment variables.
+Here, `publish.sh` reads `TOKEN` from its environment. The single-quoted Groovy string avoids interpolating the secret into the Pipeline command, and `set +x` disables shell tracing. Don’t put secrets in command-line arguments, print them, or run untrusted code while they’re in scope. Other processes running as the same account on an agent may be able to read environment variables.
 
 ## Sources
 

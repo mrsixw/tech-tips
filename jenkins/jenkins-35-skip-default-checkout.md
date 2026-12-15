@@ -1,6 +1,6 @@
 # 35 - Jenkins: skip the automatic checkout when you don’t need it
 
-By default, an agent-backed Declarative Pipeline checks out source code. For a job that only calls an external service or waits for approval, skip that checkout:
+By default, an agent-backed Declarative Pipeline checks out source code. For a job that only calls an external service or runs a pre-installed tool, skip that checkout:
 
 ```groovy
 options {
