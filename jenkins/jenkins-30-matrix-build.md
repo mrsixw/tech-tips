@@ -28,7 +28,7 @@ pipeline {
 }
 ```
 
-That’s two cells, one per platform. Each cell requests a `linux-agent` or `windows-agent`; replace the echo with your checks. Top-level `agent none` avoids keeping another executor idle while the cells run.
+That’s two cells, one per platform. Create agents with the sample `linux-agent` and `windows-agent` labels, or replace those names with labels already configured in Jenkins. Replace the echo with your checks. Top-level `agent none` avoids keeping another executor idle while the cells run.
 
 ## Sources
 

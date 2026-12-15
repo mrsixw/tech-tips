@@ -20,7 +20,7 @@ pipeline {
 }
 ```
 
-The 15-minute timer covers the approval stage. If it expires, Jenkins aborts the Pipeline run. With top-level `agent none`, the human wait doesn’t occupy an executor; the later promotion stage gets its own agent and timeout. Choose windows that fit your process.
+The 15-minute timer covers the approval stage. If nobody responds in time, that stage times out and the later promotion stage does not run. With top-level `agent none`, the human wait doesn’t occupy an executor; the later promotion stage gets its own agent and timeout. Choose windows that fit your process.
 
 ## Sources
 

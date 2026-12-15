@@ -16,7 +16,7 @@ stage('Checks') {
 }
 ```
 
-When one branch fails, Jenkins aborts the others. Use it when the remaining work no longer adds useful feedback; leave it off when you want every check result from the run.
+When one branch fails, Jenkins aborts its sibling branches and the parallel stage fails. Use it when the remaining work no longer adds useful feedback; leave it off when you want every check result from the run.
 
 ## Sources
 
