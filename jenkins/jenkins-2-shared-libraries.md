@@ -1,0 +1,44 @@
+# 2 - Jenkins Shared Libraries: stop copy-pasting that pipeline
+
+Got the same useful pipeline helper in three Jenkinsfiles? Give it one home and let each pipeline reuse it.
+
+A Jenkins Shared Library keeps reusable Pipeline code in a separate source repository. The Pipeline: Groovy Libraries plugin loads it into your job.
+
+For example, put this in `vars/cheer.groovy` in your library:
+
+```groovy
+def call(String team) {
+    echo "Hello, ${team}!"
+}
+```
+
+Then a Jenkinsfile can use it:
+
+```groovy
+@Library('build-tools') _
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Say hello') {
+            steps {
+                script {
+                    cheer('build team')
+                }
+            }
+        }
+    }
+}
+```
+
+Here, `build-tools` is the library name configured in Jenkins, and `cheer` comes from the filename `cheer.groovy`. The `call` method lets you use it like a step.
+
+Shared Libraries are handy for pipeline patterns you want to reuse and maintain in one place. Keep each helper focused, though: a tiny shared step is easier to understand than a library that tries to run the whole show.
+
+For more on the library layout and loading options, see [Jenkins: Extending with Shared Libraries](https://www.jenkins.io/doc/book/pipeline/shared-libraries/).
+
+## Sources
+
+- [Jenkins: Extending with Shared Libraries](https://www.jenkins.io/doc/book/pipeline/shared-libraries/) — checked 15 Dec 2026.
+- [Pipeline: Groovy Libraries plugin](https://plugins.jenkins.io/pipeline-groovy-lib/) — public plugin; version 822.vc95f70dea_db_7 listed, requires Jenkins 2.555.1; checked 15 Dec 2026.
