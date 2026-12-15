@@ -6,7 +6,7 @@ When branches cross and merge, a plain commit list can look like a queue at the 
 git log --oneline --graph --decorate --all
 ```
 
-`--oneline` keeps each commit compact, `--graph` draws branch lines, `--decorate` shows branch and tag names, and `--all` includes commits reachable from any local ref. Drop `--all` if you only want the current branch's history.
+`--oneline` keeps each commit compact, `--graph` draws branch lines, `--decorate` shows branch and tag names, and `--all` includes commits reachable from refs available locally, including remote-tracking branches and tags. Drop `--all` if you only want the current branch's history.
 
 It is a quick way to see where a branch split, where it merged, and which commit your branch currently points to.
 

@@ -14,4 +14,6 @@ git diff --cached
 
 The index is your draft commit. A quick review now can save a “why is that debug print here?” moment later.
 
+New files do not have hunks yet. Run `git add -N path/to/new-file` first to make one available for patch selection.
+
 **Sources:** [Git add](https://git-scm.com/docs/git-add), [Git 2.56.1 release](https://github.com/git/git/releases/tag/v2.56.1). Availability checked 15 December 2026; Git 2.56.1.
