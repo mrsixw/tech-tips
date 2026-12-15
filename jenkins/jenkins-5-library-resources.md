@@ -2,14 +2,16 @@
 
 Your library has a little JSON template or text file to go with its Groovy code? Keep it in `resources/`.
 
-For an external Shared Library, load the file with `libraryResource`:
+With an external Shared Library loaded (for example, with `@Library`), put the file under `resources/` and load it with `libraryResource`:
+
+`resources/org/example/pipeline/settings.json` maps to `org/example/pipeline/settings.json` in the step:
 
 ```groovy
 def settings = libraryResource 'org/example/pipeline/settings.json'
 echo settings
 ```
 
-The step returns the resource as a string, ready for a parser or another Pipeline step. The important boundary: Jenkins documents this for external libraries; it is not supported for internal libraries.
+The step returns the resource as a string, ready for a parser or another Pipeline step. Jenkins documents `libraryResource` for external Shared Libraries; it is not supported for Jenkins' legacy internal library mechanism.
 
 It’s a tidy way to keep code and its companion data travelling together.
 

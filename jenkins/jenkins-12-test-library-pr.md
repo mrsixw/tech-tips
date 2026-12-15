@@ -3,10 +3,14 @@
 Want to see a Shared Library change run in a real Pipeline before merging it? Jenkins documents a GitHub-specific way to point a consumer at the library PR’s head revision.
 
 ```groovy
-@Library('build-tools@pull/123/head') _
+@Library('build-tools-pr-test@pull/123/head') _
 ```
 
-Use the PR number for your library change. This works when the library is hosted on GitHub and the consumer’s SCM configuration uses GitHub. It exercises the library from a separate consumer Pipeline, which is a useful integration check.
+Use the PR number for your library change. This works when the library’s configured SCM retrieval uses GitHub and is set up to retrieve pull request references. Configure a dedicated test library for this purpose, and allow version overrides on that test library if needed. Do not enable overrides on a production trusted library just to try a PR.
+
+Treat the PR head as unreviewed code, especially when it comes from a fork. A trusted global library can run outside the Groovy sandbox with Jenkins privileges. Review the PR code before loading it through a trusted library; for unreviewed or fork changes, use an untrusted test library or an isolated test controller. Folder-level libraries are always untrusted.
+
+This exercises the library from a separate consumer Pipeline, which is a useful integration check.
 
 The number above is just an example—swap in the PR you’re testing.
 

@@ -17,6 +17,26 @@ import org.example.pipeline.Greeting
 
 `src/` is added to the Pipeline classpath, so the normal Groovy package structure applies. Keep orchestration in the Jenkinsfile or a `vars/` helper; use `src/` for reusable classes and logic.
 
+Keep a helper class focused on ordinary Groovy logic. Pipeline steps such as `echo` belong in the Jenkinsfile or a global variable, unless you deliberately pass the Pipeline script context into the class.
+
+For example, a pure helper can return a message:
+
+```groovy
+package org.example.pipeline
+
+class Greeting implements Serializable {
+    String message(String team) { "Hello, ${team}!" }
+}
+```
+
+Then call it from a Pipeline step:
+
+```groovy
+node {
+    echo new Greeting().message('build team')
+}
+```
+
 ## Sources
 
 - [Jenkins: Extending with Shared Libraries](https://www.jenkins.io/doc/book/pipeline/shared-libraries/) — checked 15 Dec 2026.

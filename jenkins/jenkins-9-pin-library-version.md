@@ -3,12 +3,12 @@
 Shared Libraries can load from a branch, tag, or commit reference understood by their source control system. Put the reference after `@`:
 
 ```groovy
-@Library('build-tools@v1') _
+@Library('build-tools@0123456789abcdef0123456789abcdef01234567') _
 ```
 
-For Git, a tag is easy to read; a commit ID points to an exact revision. A branch is convenient while developing, but its contents can move.
+For Git, a full commit SHA selects an exact revision. A branch or tag is a named reference and can move, even if teams often treat release tags as stable.
 
-Pick the reference that matches your goal: a steady release for repeatable builds, or a moving branch when you’re deliberately testing the latest work.
+Pick the reference that matches your goal: use a full commit SHA when you need an exact revision, or a branch when you’re deliberately testing moving work.
 
 ## Sources
 

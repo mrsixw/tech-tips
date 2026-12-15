@@ -7,7 +7,7 @@
 import org.example.pipeline.Greeting
 
 node {
-    new Greeting().sayHello()
+    echo new Greeting().message('build team')
 }
 ```
 
