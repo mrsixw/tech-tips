@@ -15,7 +15,7 @@ pipeline {
 }
 ```
 
-The top-level value applies throughout the Pipeline; the stage value applies only to steps in that stage. Scripted Pipeline has a different tool for temporary changes: `withEnv`.
+The top-level value applies throughout the Pipeline; the stage value applies only to steps in that stage. For temporary changes within steps, `withEnv` works in both Declarative and Scripted Pipeline.
 
 ## Sources
 

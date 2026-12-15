@@ -6,13 +6,15 @@ Wrap a small operation that can safely be repeated with `retry`:
 stage('Check service') {
     steps {
         retry(3) {
-            sh './check-remote-service.sh'
+            timeout(time: 5, unit: 'MINUTES') {
+                sh './check-remote-service.sh'
+            }
         }
     }
 }
 ```
 
-Jenkins retries the block when it throws an exception, up to the configured limit. Keep the block focused: retrying a deployment or another non-idempotent action might repeat side effects. For a bigger section, add `timeout` too, so a hung attempt does not squat on an executor forever.
+`retry(3)` allows up to three attempts total, and a manual abort is not retried. Here, the timeout limits each attempt; put `timeout` outside `retry` to set one limit for the whole retry sequence. Replace the sample script with a repeatable check from your project. Retrying a deployment or another non-idempotent action might repeat side effects.
 
 ## Sources
 

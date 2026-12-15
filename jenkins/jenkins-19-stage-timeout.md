@@ -14,5 +14,5 @@ Allow for both agent startup and the work itself. A top-level Pipeline timeout h
 
 ## Sources
 
-- [Jenkins: Pipeline syntax — stage options and timeout](https://www.jenkins.io/doc/book/pipeline/syntax/#stage-options) — checked 15 Dec 2026.
+- [Jenkins: Pipeline syntax — differences between top-level and stage-level agents](https://www.jenkins.io/doc/book/pipeline/syntax/#differences-between-top-level-and-stage-level-agents) — checked 15 Dec 2026.
 - [Pipeline: Declarative plugin](https://plugins.jenkins.io/pipeline-model-definition/) — public release 2.2296.vdf475b_647b_d8; requires Jenkins 2.504.3 for that release; availability checked 15 Dec 2026.

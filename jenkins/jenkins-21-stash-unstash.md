@@ -1,16 +1,24 @@
 # 21 - Jenkins: `stash` it here, `unstash` it later
 
-Need to pass a small file from one stage to another in the same Pipeline run? Stash it, then unstash it where it’s needed:
+Need to pass a small file between agents or workspaces in the same Pipeline run? Stash it on the build agent, then unstash it where it’s needed:
 
 ```groovy
 pipeline {
-    agent any
+    agent none
     stages {
         stage('Build') {
-            steps { stash name: 'site', includes: 'dist/**' }
+            agent { label 'linux-builder' }
+            steps {
+                sh 'mkdir -p dist && printf "Hello\\n" > dist/index.html'
+                stash name: 'site', includes: 'dist/**'
+            }
         }
         stage('Test') {
-            steps { unstash 'site' }
+            agent { label 'linux-test' }
+            steps {
+                unstash 'site'
+                sh 'test -f dist/index.html'
+            }
         }
     }
 }

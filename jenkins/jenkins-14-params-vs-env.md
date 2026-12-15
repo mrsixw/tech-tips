@@ -22,7 +22,7 @@ pipeline {
 }
 ```
 
-Here `RUN_CHECKS` stays a Boolean when read from `params`. Parameter values are also exported as environment variables when the build starts. Use `env.BUILD_NUMBER` in Groovy or `$BUILD_NUMBER` inside a shell. That distinction saves you from treating the string `'false'` as a Groovy truthy value.
+Here `params.RUN_CHECKS` is a Boolean; `env.RUN_CHECKS` is the string `'true'` or `'false'`. In Groovy, even the string `'false'` is truthy, so `if (env.RUN_CHECKS)` won’t do what you mean. Compare it explicitly with `'true'`, or use `params.RUN_CHECKS` for the Boolean.
 
 ## Sources
 

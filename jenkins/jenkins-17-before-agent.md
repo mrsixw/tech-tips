@@ -13,7 +13,7 @@ stage('Build preview') {
 }
 ```
 
-Skipped branch? No agent allocation needed. Handy when agents are scarce or slow to start. This is a scheduling detail, not a security boundary: still protect sensitive agents and credentials.
+The `branch` condition works in Multibranch Pipelines; for another job type, choose a condition it supports. Skipped stage? No agent allocation needed. Handy when agents are scarce or slow to start. This is a scheduling detail, not a security boundary: still protect sensitive agents and credentials.
 
 ## Sources
 
