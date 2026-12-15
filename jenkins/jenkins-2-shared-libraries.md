@@ -32,7 +32,7 @@ pipeline {
 }
 ```
 
-Here, `build-tools` is the library name configured in Jenkins, and `v1` is an example tag (the SCM can also use a branch or commit). `cheer` comes from the filename `cheer.groovy`; its `call` method lets you use it like a step. The `script` block is needed here because this is a global-variable call inside Declarative Pipeline.
+Here, `build-tools` is the library name configured in Jenkins, and `v1` is an example tag (the SCM can also use a branch or commit). The trailing `_` is a placeholder: it lets `@Library` load global variables without an `import`. `cheer` comes from the filename `cheer.groovy`; its `call` method lets you use it like a step. The `script` block is needed here because this is a global-variable call inside Declarative Pipeline.
 
 Shared Libraries are handy for pipeline patterns you want to reuse and maintain in one place. Keep each helper focused, though: a tiny shared step is easier to understand than a library that tries to run the whole show.
 
