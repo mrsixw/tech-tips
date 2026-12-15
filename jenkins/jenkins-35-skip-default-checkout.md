@@ -12,5 +12,5 @@ If a later stage does need the repository, check it out there with `checkout scm
 
 ## Sources
 
-- [Jenkins Pipeline syntax — `skipDefaultCheckout`](https://www.jenkins.io/doc/book/pipeline/syntax/#options) — checked 15 Dec 2026.
+- [Jenkins Pipeline syntax — `skipDefaultCheckout`](https://www.jenkins.io/doc/book/pipeline/syntax/) — checked 15 Dec 2026.
 - [Jenkins LTS changelog](https://www.jenkins.io/changelog-stable/) — public LTS 2.580.3, released 25 Nov 2026; availability checked 15 Dec 2026.

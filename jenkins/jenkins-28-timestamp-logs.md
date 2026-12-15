@@ -12,6 +12,6 @@ Now each console line gets a time marker. It’s a small change that turns “wh
 
 ## Sources
 
-- [Jenkins Pipeline syntax — `timestamps`](https://www.jenkins.io/doc/book/pipeline/syntax/#options) — checked 15 Dec 2026.
+- [Jenkins Pipeline syntax — `timestamps`](https://www.jenkins.io/doc/book/pipeline/syntax/) — checked 15 Dec 2026.
 - [Timestamper plugin](https://plugins.jenkins.io/timestamper/) — public release 1.32; requires Jenkins 2.555.3; checked 15 Dec 2026.
 - [Jenkins LTS changelog](https://www.jenkins.io/changelog-stable/) — public LTS 2.580.3, released 25 Nov 2026; availability checked 15 Dec 2026.

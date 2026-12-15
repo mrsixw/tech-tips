@@ -12,6 +12,6 @@ For example, put test report collection in the test stage’s `post` section, th
 
 ## Sources
 
-- [Jenkins Pipeline syntax — `skipStagesAfterUnstable`](https://www.jenkins.io/doc/book/pipeline/syntax/#options) — checked 15 Dec 2026.
+- [Jenkins Pipeline syntax — `skipStagesAfterUnstable`](https://www.jenkins.io/doc/book/pipeline/syntax/) — checked 15 Dec 2026.
 - [Pipeline: Declarative plugin](https://plugins.jenkins.io/pipeline-model-definition/) — public release 2.2296.vdf475b_647b_d8; requires Jenkins 2.504.3; checked 15 Dec 2026.
 - [Jenkins LTS changelog](https://www.jenkins.io/changelog-stable/) — public LTS 2.580.3, released 25 Nov 2026; availability checked 15 Dec 2026.

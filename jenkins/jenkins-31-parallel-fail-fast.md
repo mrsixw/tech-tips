@@ -20,5 +20,5 @@ When one branch fails, Jenkins aborts the others. Use it when the remaining work
 
 ## Sources
 
-- [Jenkins Pipeline syntax — Parallel](https://www.jenkins.io/doc/book/pipeline/syntax/#parallel) — checked 15 Dec 2026.
+- [Jenkins Pipeline syntax — Parallel](https://www.jenkins.io/doc/book/pipeline/syntax/) — checked 15 Dec 2026.
 - [Jenkins LTS changelog](https://www.jenkins.io/changelog-stable/) — public LTS 2.580.3, released 25 Nov 2026; availability checked 15 Dec 2026.

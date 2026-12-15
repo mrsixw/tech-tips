@@ -12,5 +12,5 @@ With `abortPrevious: true`, a newer run stops the earlier one. Leave the argumen
 
 ## Sources
 
-- [Jenkins Pipeline syntax — `disableConcurrentBuilds`](https://www.jenkins.io/doc/book/pipeline/syntax/#options) — checked 15 Dec 2026.
+- [Jenkins Pipeline syntax — `disableConcurrentBuilds`](https://www.jenkins.io/doc/book/pipeline/syntax/) — checked 15 Dec 2026.
 - [Jenkins LTS changelog](https://www.jenkins.io/changelog-stable/) — public LTS 2.580.3, released 25 Nov 2026; availability checked 15 Dec 2026.
