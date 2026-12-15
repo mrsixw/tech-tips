@@ -8,7 +8,7 @@ options {
 }
 ```
 
-This targets the most recent 20 build records and, by default, their associated logs and artifacts. Builds marked keep-forever, the last successful build, the last stable build, and builds still running are kept, so you may see more than 20. Separate artifact-retention settings can also keep older artifacts. Adjust the number to fit how often the job runs and how long its output is useful.
+This targets the most recent 20 build records and, by default, their associated logs and artifacts. Builds marked keep-forever, the last successful build, the last stable build, and builds still running are kept, so you may see more than 20. `artifactNumToKeepStr` and `artifactDaysToKeepStr` can remove artifacts sooner than their build records; external artifact storage may have its own deletion settings. Adjust the number to fit how often the job runs and how long its output is useful.
 
 ## Sources
 

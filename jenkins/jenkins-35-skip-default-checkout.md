@@ -1,6 +1,6 @@
 # 35 - Jenkins: skip the automatic checkout when you don’t need it
 
-By default, an agent-backed Declarative Pipeline checks out source code. For a job that only calls an external service or runs a pre-installed tool, skip that checkout:
+By default, an agent-backed Declarative Pipeline loaded from SCM (for example, a multibranch Pipeline) checks out source code. For a job that only calls an external service or runs a pre-installed tool, skip that checkout:
 
 ```groovy
 options {
@@ -8,7 +8,7 @@ options {
 }
 ```
 
-If a later stage does need the repository, check it out there with `checkout scm`. This keeps setup focused and avoids fetching code into stages that never use it.
+If a later stage does need that repository, check it out there with `checkout scm`. This keeps setup focused and avoids fetching code into stages that never use it.
 
 ## Sources
 
