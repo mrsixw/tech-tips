@@ -15,7 +15,7 @@ def call(String team) {
 Then a Jenkinsfile can use it:
 
 ```groovy
-@Library('build-tools') _
+@Library('build-tools@v1') _
 
 pipeline {
     agent any
@@ -32,7 +32,7 @@ pipeline {
 }
 ```
 
-Here, `build-tools` is the library name configured in Jenkins, and `cheer` comes from the filename `cheer.groovy`. The `call` method lets you use it like a step.
+Here, `build-tools` is the library name configured in Jenkins, and `v1` is an example tag (the SCM can also use a branch or commit). `cheer` comes from the filename `cheer.groovy`; its `call` method lets you use it like a step. The `script` block is needed here because this is a global-variable call inside Declarative Pipeline.
 
 Shared Libraries are handy for pipeline patterns you want to reuse and maintain in one place. Keep each helper focused, though: a tiny shared step is easier to understand than a library that tries to run the whole show.
 
@@ -41,4 +41,4 @@ For more on the library layout and loading options, see [Jenkins: Extending with
 ## Sources
 
 - [Jenkins: Extending with Shared Libraries](https://www.jenkins.io/doc/book/pipeline/shared-libraries/) — checked 15 Dec 2026.
-- [Pipeline: Groovy Libraries plugin](https://plugins.jenkins.io/pipeline-groovy-lib/) — public plugin; version 822.vc95f70dea_db_7 listed, requires Jenkins 2.555.1; checked 15 Dec 2026.
+- [Pipeline: Groovy Libraries plugin](https://plugins.jenkins.io/pipeline-groovy-lib/) — public plugin; its recently listed release 822.vc95f70dea_db_7 requires Jenkins 2.555.1. That is the requirement for this release, not for Shared Libraries generally; checked 15 Dec 2026.
