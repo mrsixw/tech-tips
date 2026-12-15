@@ -11,11 +11,10 @@ ENTRYPOINT ["python", "-m", "http.server"]
 CMD ["8000", "--directory", "/srv"]
 ```
 
-Run the image as-is to serve `site/` on port 8000. Add a command-line argument to `docker run` to replace the `CMD` defaults while keeping the `ENTRYPOINT`. Exec form avoids a shell wrapper, so the server receives the configured stop signal directly; the app still needs to handle that signal for a graceful shutdown.
+Put an `index.html` in `site/`, then build the image. For a local demo, publish the port with `docker run --rm -p 8000:8000 <image>`. Add a command-line argument to replace the `CMD` defaults while keeping the `ENTRYPOINT`, and publish the matching port: `docker run --rm -p 9000:9000 <image> 9000`. This Python server is for demos, not production. Exec form avoids a shell wrapper, so the server receives the configured stop signal directly; the app still needs to handle that signal for a graceful shutdown.
 
 ## Sources
 
 - [Dockerfile reference — `ENTRYPOINT`](https://docs.docker.com/reference/dockerfile/#entrypoint) — checked 15 Dec 2026.
 - [Dockerfile reference — `CMD`](https://docs.docker.com/reference/dockerfile/#cmd) and [`STOPSIGNAL`](https://docs.docker.com/reference/dockerfile/#stopsignal) — checked 15 Dec 2026.
 - [Python versions](https://www.python.org/doc/versions/) and [Docker Official Image tags for `python`](https://hub.docker.com/_/python) — Python 3.14.11 and `3.14.11-slim` are public; checked 15 Dec 2026.
-- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.

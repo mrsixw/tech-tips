@@ -3,7 +3,7 @@
 An `ARG` before the first `FROM` can parameterize the base image, but it isn’t automatically available inside the stage:
 
 ```dockerfile
-ARG BASE_TAG=3.23
+ARG BASE_TAG=3.25
 FROM alpine:${BASE_TAG}
 
 ARG BASE_TAG
@@ -15,4 +15,4 @@ The second `ARG` brings the value into the stage. From that line, it’s availab
 ## Sources
 
 - [Docker: Build variables — scope](https://docs.docker.com/build/building/variables/#scope) — checked 15 Dec 2026.
-- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.
+- [Docker Official Image tags for `alpine`](https://hub.docker.com/_/alpine) — public `3.25` image tag; checked 15 Dec 2026.
