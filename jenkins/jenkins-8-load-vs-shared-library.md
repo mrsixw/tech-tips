@@ -15,9 +15,7 @@ def greet() {
 return this
 ```
 
-Then the Jenkinsfile can load and call it:
-
-In a Pipeline from SCM or multibranch job, check out the repository before loading the file:
+In a Pipeline from SCM or multibranch job, check out the repository before loading and calling the file:
 
 ```groovy
 node {

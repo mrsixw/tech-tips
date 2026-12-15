@@ -6,7 +6,9 @@ Shared Libraries can load from a branch, tag, or commit reference understood by 
 @Library('build-tools@0123456789abcdef0123456789abcdef01234567') _
 ```
 
-For Git, a full commit SHA selects an exact revision. A branch or tag is a named reference and can move, even if teams often treat release tags as stable.
+For Git, a full commit SHA selects an exact revision when the configured SCM retrieval method can resolve it. A branch or tag is a named reference and can move, even if teams often treat release tags as stable.
+
+If you specify a version that differs from a configured default, the library must allow version overrides; see [tip 10](jenkins-10-default-library-version.md).
 
 Pick the reference that matches your goal: use a full commit SHA when you need an exact revision, or a branch when you’re deliberately testing moving work.
 

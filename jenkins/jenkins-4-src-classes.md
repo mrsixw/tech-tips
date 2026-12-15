@@ -8,13 +8,6 @@ Use the package name as the directory path:
 src/org/example/pipeline/Greeting.groovy
 ```
 
-Then import the class in your Jenkinsfile:
-
-```groovy
-@Library('build-tools@v1')
-import org.example.pipeline.Greeting
-```
-
 `src/` is added to the Pipeline classpath, so the normal Groovy package structure applies. Keep orchestration in the Jenkinsfile or a `vars/` helper; use `src/` for reusable classes and logic.
 
 Keep a helper class focused on ordinary Groovy logic. Pipeline steps such as `echo` belong in the Jenkinsfile or a global variable, unless you deliberately pass the Pipeline script context into the class.
@@ -32,6 +25,9 @@ class Greeting implements Serializable {
 Then call it from a Pipeline step:
 
 ```groovy
+@Library('build-tools@v1')
+import org.example.pipeline.Greeting
+
 node {
     echo new Greeting().message('build team')
 }

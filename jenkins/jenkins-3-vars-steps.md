@@ -10,7 +10,7 @@ def call(String team) {
 }
 ```
 
-The filename becomes the global name, so a consumer can call `cheer('build team')`. The `call` method makes the helper behave like a Pipeline step. Use a valid Groovy identifier as the filename basename—conventionally lower-case or camelCased, without hyphens. Keep shared globals stateless so a Jenkins restart does not wipe important state.
+The filename becomes the global name, so a consumer can call `cheer('build team')`. The `call` method makes the helper behave like a Pipeline step. Use a valid Groovy identifier as the filename basename—conventionally lower-case or camelCased, without hyphens. Keep shared globals stateless so build behavior does not depend on mutable state between calls.
 
 Think of `vars/` as the library’s friendly front desk: a small, clear entry point for a reusable bit of pipeline work.
 
