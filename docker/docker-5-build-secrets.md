@@ -19,4 +19,5 @@ The secret is available only to that `RUN` instruction and isn’t baked into th
 ## Sources
 
 - [Docker: Build secrets](https://docs.docker.com/build/building/secrets/) — secret mounts and CLI options; checked 15 Dec 2026.
-- [Dockerfile reference — `RUN --mount=type=secret`](https://docs.docker.com/reference/dockerfile/#run---mounttypesecret) — BuildKit frontend `docker/dockerfile:1`; Docker Engine 29.8.1 publicly released; availability checked 15 Dec 2026.
+- [Dockerfile reference — `RUN --mount=type=secret`](https://docs.docker.com/reference/dockerfile/#run---mounttypesecret) — BuildKit frontend `docker/dockerfile:1`; checked 15 Dec 2026.
+- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.

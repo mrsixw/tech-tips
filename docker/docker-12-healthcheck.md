@@ -12,4 +12,4 @@ Use an endpoint that reflects whether your app can really serve work, and includ
 ## Sources
 
 - [Dockerfile reference — `HEALTHCHECK`](https://docs.docker.com/reference/dockerfile/#healthcheck) — checked 15 Dec 2026.
-- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.8.1 release listed; availability checked 15 Dec 2026.
+- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.

@@ -12,4 +12,5 @@ This is handy for importing a small, known file without making that source image
 ## Sources
 
 - [Dockerfile reference — `COPY --from`](https://docs.docker.com/reference/dockerfile/#copy---from) — checked 15 Dec 2026.
-- [Docker: Multi-stage builds](https://docs.docker.com/build/building/multi-stage/) — Docker Engine 29.8.1 publicly released; availability checked 15 Dec 2026.
+- [Docker: Multi-stage builds](https://docs.docker.com/build/building/multi-stage/) — checked 15 Dec 2026.
+- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.

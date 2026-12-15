@@ -14,4 +14,4 @@ Patterns are matched from the context root. This can speed up builds and stops e
 ## Sources
 
 - [Docker: Build context — `.dockerignore` files](https://docs.docker.com/build/concepts/context/#dockerignore-files) — checked 15 Dec 2026.
-- [Dockerfile reference](https://docs.docker.com/reference/dockerfile/#copy) — Docker Engine 29.8.1 publicly released; availability checked 15 Dec 2026.
+- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.

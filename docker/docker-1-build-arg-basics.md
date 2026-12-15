@@ -1,6 +1,6 @@
 # 1 - Docker: pass build-time choices with `ARG`
 
-`ARG` gives a Dockerfile a value you can set when building the image:
+The syntax is `ARG <name>[=<default>]`. It gives a Dockerfile a value you can set when building the image:
 
 ```dockerfile
 FROM alpine
@@ -15,4 +15,5 @@ For the full instruction syntax and its scope rules, keep the [Dockerfile `ARG` 
 ## Sources
 
 - [Docker: Build variables](https://docs.docker.com/build/building/variables/) — `ARG` and `--build-arg`; checked 15 Dec 2026.
-- [Dockerfile reference](https://docs.docker.com/reference/dockerfile/#arg) — Dockerfile frontend `docker/dockerfile:1`; Docker Engine 29.8.1 publicly released; availability checked 15 Dec 2026.
+- [Dockerfile reference](https://docs.docker.com/reference/dockerfile/#arg) — Dockerfile frontend `docker/dockerfile:1`; checked 15 Dec 2026.
+- [Docker Engine 29 release notes](https://docs.docker.com/engine/release-notes/29/) — public Engine 29.10.2, released 10 Dec 2026; availability checked 15 Dec 2026.
